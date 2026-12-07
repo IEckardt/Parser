@@ -10,14 +10,14 @@ Also, I used PowerShell on Windows, and can't speak to the process of running th
 To run the parser:
 1. Install the project files.
 2. Open your PowerShell terminal and navigate to the folder containing the g4 file.
-3. In terminal, assuming you have antlr4, grun, and CLASSPATH configured, you can paste these commands, replacing input.py with your desired program to parse:\n
-"antlr4 CMPSC4450_Deliverable3_iebd6.g4\n
-javac CMPSC4450_Deliverable3_iebd6*.java\n
-grun CMPSC4450_Deliverable3_iebd6 program -gui input.py"\n\n
+3. In terminal, assuming you have antlr4, grun, and CLASSPATH configured, you can paste these commands, replacing input.py with your desired program to parse:<br>
+"antlr4 CMPSC4450_Deliverable3_iebd6.g4<br>
+javac CMPSC4450_Deliverable3_iebd6*.java<br>
+grun CMPSC4450_Deliverable3_iebd6 program -gui input.py"<br><br>
 
-If you don't have those, you can use the direct path to the ANTLR jar if you know its location:\n
-java -jar <path-to-antlr-4.13.2-complete.jar> CMPSC4450_Deliverable3_iebd6.g4\n
-javac -cp ".;<path-to-antlr-4.13.2-complete.jar>" CMPSC4450_Deliverable3_iebd6*.java\n
-java -cp ".;<path-to-antlr-4.13.2-complete.jar>" org.antlr.v4.gui.TestRig CMPSC4450_Deliverable3_iebd6 program -gui input.py\n\n
+If you don't have those, you can use the direct path to the ANTLR jar if you know its location:<br>
+java -jar <path-to-antlr-4.13.2-complete.jar> CMPSC4450_Deliverable3_iebd6.g4<br>
+javac -cp ".;<path-to-antlr-4.13.2-complete.jar>" CMPSC4450_Deliverable3_iebd6*.java<br>
+java -cp ".;<path-to-antlr-4.13.2-complete.jar>" org.antlr.v4.gui.TestRig CMPSC4450_Deliverable3_iebd6 program -gui input.py<br><br>
 
 This should open the parse tree in a visual GUI.
