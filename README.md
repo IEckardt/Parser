@@ -4,7 +4,7 @@ This project is a basic parser and lexer that reads for Python-style syntax. It'
 
 The team is a one man, just me, Isaac Eckardt.
 
-This project requires Java JDK and the ANTLR parse library installed. I used Java 21.0.12.1 and ANTLR 4.13.2.\n
+This project requires Java JDK and the ANTLR parse library installed. I used Java 21.0.12.1 and ANTLR 4.13.2.<br>
 Also, I used PowerShell on Windows, and can't speak to the process of running this on a different OS.
 
 To run the parser:
