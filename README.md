@@ -21,3 +21,4 @@ javac -cp ".;<path-to-antlr-4.13.2-complete.jar>" CMPSC4450_Deliverable3_iebd6*.
 java -cp ".;<path-to-antlr-4.13.2-complete.jar>" org.antlr.v4.gui.TestRig CMPSC4450_Deliverable3_iebd6 program -gui input.py<br><br>
 
 This should open the parse tree in a visual GUI.
+Video demo: https://www.youtube.com/watch?v=5E7Y9GXKKy8
